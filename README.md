@@ -113,11 +113,12 @@ The API charge is exactly 0.01 USDC for the brief. In the x402 exact flow the pa
 
 ## Proof
 
-Add the transaction hash from `receipts/latest-paid-call.json` here after the first real paid run.
+First real paid run completed on 2026-12-09.
 
-- Transaction hash: pending first paid run
+- Transaction hash: `0xc3039253630e2a5ebb020d8ba483e7ae450bab73a88310e22c9bb6c60af99e11`
 - Network: Base (`eip155:8453`)
 - Price: $0.01 USDC
+- Payer: `0xC7a3f67d7Af9339555d9bbFf3125fB87F1683c5F`
 
 ## Use as a Vercel AI SDK tool
 
