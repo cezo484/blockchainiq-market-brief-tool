@@ -1,0 +1,21 @@
+{
+  "chain": "btc",
+  "title": "Bitcoin Network",
+  "asOf": "2026-11-29",
+  "transactions": {
+    "value": 608030,
+    "unit": "count",
+    "basis": "total for the UTC day; confirmed transactions, coinbase included"
+  },
+  "activeAddresses": {
+    "value": 576719,
+    "unit": "count",
+    "basis": "distinct addresses in any input or output during the UTC day"
+  },
+  "fees": {
+    "value": 2.88801366,
+    "unit": "BTC",
+    "basis": "total for the UTC day; fees paid to miners, the block subsidy is not included"
+  },
+  "refreshedAt": "2026-12-01T17:00:48.650Z"
+}
