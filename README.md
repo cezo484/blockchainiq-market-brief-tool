@@ -4,7 +4,7 @@ A Vercel AI SDK tool that buys the Blockchain IQ market brief through x402 on Ba
 
 Contest slot: Vercel AI SDK.
 
-![Guarded x402 flow](demo/flow-diagram.png)
+![Guarded x402 flow](demo/flow-diagram.svg)
 
 ## Problem
 
@@ -41,7 +41,7 @@ The paid result includes:
 
 The free sample path uses `GET https://www.blockchainiq.co/api/x402/v1/sample`. It does not sign or pay. A saved sample response is in `demo/sample-output.json`, and the card below was generated from that file.
 
-![Blockchain IQ free sample card](demo/sample-brief-card.png)
+![Blockchain IQ free sample card](demo/sample-brief-card.svg)
 
 ```json
 {
@@ -55,7 +55,7 @@ The free sample path uses `GET https://www.blockchainiq.co/api/x402/v1/sample`. 
 }
 ```
 
-Regenerate the demo images after refreshing the sample:
+Regenerate the PNG demo images after refreshing the sample:
 
 ```bash
 node src/cli.js sample > demo/sample-output.json
@@ -160,7 +160,7 @@ npm run agent -- "Use the market brief tool once, then summarize the risk flags.
 - `src/tool.js`: Vercel AI SDK tool definition.
 - `src/cli.js`: `sample`, `quote` and `paid-brief` commands.
 - `src/agent.js`: optional model demo.
-- `demo/`: free sample output, demo image generator, sample card, and flow diagram.
+- `demo/`: free sample output, SVG sample card and flow diagram, and the PNG demo image generator.
 - `test/`: Node test runner tests with mocked HTTP and payment fetches.
 
 ## License

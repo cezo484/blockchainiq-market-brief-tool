@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Guarded x402 flow</title>
+  <desc id="desc">Quote, validate, paid call, receipt, and structured brief. The signer is created only after the unpaid quote passes every check.</desc>
+  <rect width="1200" height="675" fill="#0b1220"/>
+  <text x="54" y="72" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#eef4ff">Guarded x402 flow</text>
+  <text x="54" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9fb3d1">The signer is created only after the unpaid quote passes every check.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <rect x="42" y="170" width="196" height="190" rx="18" fill="#16263f" stroke="#6cb8ff" stroke-width="2"/>
+    <text x="140" y="222" font-size="24" font-weight="700" fill="#eef4ff">1. Quote</text>
+    <text x="140" y="272" font-size="19" fill="#9fb3d1">Unpaid request</text>
+    <text x="140" y="302" font-size="19" fill="#9fb3d1">HTTP 402</text>
+
+    <rect x="278" y="170" width="196" height="190" rx="18" fill="#16263f" stroke="#5ee1a6" stroke-width="2"/>
+    <text x="376" y="222" font-size="24" font-weight="700" fill="#eef4ff">2. Validate</text>
+    <text x="376" y="262" font-size="19" fill="#9fb3d1">exact + Base</text>
+    <text x="376" y="292" font-size="19" fill="#9fb3d1">USDC + payee</text>
+    <text x="376" y="322" font-size="19" fill="#9fb3d1">&lt;= $0.01</text>
+
+    <rect x="514" y="170" width="196" height="190" rx="18" fill="#16263f" stroke="#ffd166" stroke-width="2"/>
+    <text x="612" y="222" font-size="24" font-weight="700" fill="#eef4ff">3. Paid call</text>
+    <text x="612" y="272" font-size="19" fill="#9fb3d1">Approval-gated</text>
+    <text x="612" y="302" font-size="19" fill="#9fb3d1">x402 payment</text>
+
+    <rect x="750" y="170" width="196" height="190" rx="18" fill="#16263f" stroke="#5ee1a6" stroke-width="2"/>
+    <text x="848" y="222" font-size="24" font-weight="700" fill="#eef4ff">4. Receipt</text>
+    <text x="848" y="272" font-size="18" fill="#9fb3d1">PAYMENT-RESPONSE</text>
+    <text x="848" y="302" font-size="19" fill="#9fb3d1">success + tx hash</text>
+
+    <rect x="986" y="170" width="172" height="190" rx="18" fill="#16263f" stroke="#6cb8ff" stroke-width="2"/>
+    <text x="1072" y="222" font-size="24" font-weight="700" fill="#eef4ff">5. Brief</text>
+    <text x="1072" y="262" font-size="19" fill="#9fb3d1">Sections, metrics</text>
+    <text x="1072" y="292" font-size="19" fill="#9fb3d1">takeaways</text>
+
+    <path d="M244 265h26m-8-8 8 8-8 8" fill="none" stroke="#9fb3d1" stroke-width="3"/>
+    <path d="M480 265h26m-8-8 8 8-8 8" fill="none" stroke="#9fb3d1" stroke-width="3"/>
+    <path d="M716 265h26m-8-8 8 8-8 8" fill="none" stroke="#9fb3d1" stroke-width="3"/>
+    <path d="M952 265h26m-8-8 8 8-8 8" fill="none" stroke="#9fb3d1" stroke-width="3"/>
+  </g>
+
+  <rect x="54" y="420" width="1092" height="190" rx="18" fill="#111c30" stroke="#29456e" stroke-width="2"/>
+  <text x="90" y="472" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#eef4ff">Fail-closed rules</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#9fb3d1">
+    <text x="90" y="518">•  Wrong network, asset, payee, scheme, or amount: stop before signing.</text>
+    <text x="90" y="556">•  Missing or failed settlement receipt: treat the paid response as an error.</text>
+    <text x="90" y="594">•  Malformed brief payload: fail loudly instead of inventing a summary.</text>
+  </g>
+</svg>

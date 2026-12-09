@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Blockchain IQ free sample</title>
+  <desc id="desc">Bitcoin Network sample with transactions, active addresses, and fees from the saved free sample output.</desc>
+  <rect width="1200" height="675" fill="#0b1220"/>
+  <text x="54" y="72" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#eef4ff">Blockchain IQ free sample</text>
+  <text x="54" y="112" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9fb3d1">Bitcoin Network  |  as of 2026-11-29  |  refreshed 2026-12-01T17:00:48.650Z</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="54" y="155" width="340" height="165" rx="18" fill="#16263f" stroke="#29456e" stroke-width="2"/>
+    <text x="84" y="205" font-size="17" font-weight="700" letter-spacing="1" fill="#9fb3d1">TRANSACTIONS</text>
+    <text x="84" y="262" font-size="42" font-weight="700" fill="#eef4ff">608,030</text>
+    <text x="84" y="290" font-size="15" fill="#9fb3d1">total for the UTC day; confirmed</text>
+    <text x="84" y="310" font-size="15" fill="#9fb3d1">transactions, coinbase included</text>
+
+    <rect x="430" y="155" width="340" height="165" rx="18" fill="#16263f" stroke="#29456e" stroke-width="2"/>
+    <text x="460" y="205" font-size="17" font-weight="700" letter-spacing="1" fill="#9fb3d1">ACTIVE ADDRESSES</text>
+    <text x="460" y="262" font-size="42" font-weight="700" fill="#eef4ff">576,719</text>
+    <text x="460" y="290" font-size="15" fill="#9fb3d1">distinct addresses in any input</text>
+    <text x="460" y="310" font-size="15" fill="#9fb3d1">or output during the UTC day</text>
+
+    <rect x="806" y="155" width="340" height="165" rx="18" fill="#16263f" stroke="#29456e" stroke-width="2"/>
+    <text x="836" y="205" font-size="17" font-weight="700" letter-spacing="1" fill="#9fb3d1">FEES</text>
+    <text x="836" y="262" font-size="42" font-weight="700" fill="#eef4ff">2.888 BTC</text>
+    <text x="836" y="290" font-size="15" fill="#9fb3d1">total for the UTC day; fees paid</text>
+    <text x="836" y="310" font-size="15" fill="#9fb3d1">to miners, subsidy not included</text>
+  </g>
+
+  <rect x="54" y="365" width="1092" height="210" rx="18" fill="#111c30" stroke="#29456e" stroke-width="2"/>
+  <text x="90" y="420" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#eef4ff">What the tool returns</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#9fb3d1">
+    <text x="90" y="468">•  Sample mode validates the free response before any payment path is used.</text>
+    <text x="90" y="508">•  Paid mode adds sections: market pulse, leaders, trend mix, risk watch, events.</text>
+    <text x="90" y="548">•  Every paid result must include a successful PAYMENT-RESPONSE receipt with a transaction hash.</text>
+  </g>
+  <text x="54" y="632" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#ffd166">Generated from demo/sample-output.json. No paid call was made for this card.</text>
+</svg>
